@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Shanghai Kickoff: An Interactive Simulation</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="game-container">
+        <header>
+            <h1>The Shanghai Kickoff</h1>
+            <div id="meter-container">
+                <span id="meter-label">Linguistic Friction Level:</span>
+                <div id="friction-bar-bg">
+                    <div id="friction-bar"></div>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <div id="video-wrapper">
+                <video id="video-player" playsinline>
+                    <source id="video-source" src="media/turn1_intro.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+
+            <div id="stage-info">
+                <h2 id="turn-heading">Turn 1: Pre-Meeting Strategy</h2>
+                <p id="scenario-text">The virtual waiting room before the Shanghai client team logs onto the Zoom call...</p>
+            </div>
+
+            <div id="choices-container">
+                </div>
+        </main>
+
+        <footer>
+            <p>Language Justice & Plain English Training System | Powered by GitHub Pages</p>
+        </footer>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
